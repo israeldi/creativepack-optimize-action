@@ -8,6 +8,8 @@ Optimize PNG/JPEG assets in a built HTML5 advertising ZIP, save a verified ZIP a
 
 Use Python 3.10+ to check a built archive before opening an account. The check reads the ZIP locally and uses the same supported-archive rules as the Action. It sends zero requests and leaves your files intact.
 
+See the [worked example with a 51-second walkthrough](docs/zip-preflight-example.md): an original 809,389-byte sample, its actual local preflight result, pinned reproduction commands and the limits of interpreting archive composition.
+
 ```sh
 git clone https://github.com/israeldi/creativepack-optimize-action.git
 cd creativepack-optimize-action
