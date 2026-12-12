@@ -14,6 +14,8 @@ Use Python 3.10+ to check a built archive before opening an account. The check r
 
 See the [worked example with a 51-second walkthrough](docs/zip-preflight-example.md): an original 809,389-byte sample, its actual local preflight result, pinned reproduction commands and the limits of interpreting archive composition.
 
+[Watch the preflight with English captions and a timed transcript](https://israeldi.github.io/products/creativepack-zip-preflight/).
+
 ```sh
 git clone https://github.com/israeldi/creativepack-optimize-action.git
 cd creativepack-optimize-action
