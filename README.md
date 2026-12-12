@@ -2,7 +2,7 @@
 
 Optimize PNG/JPEG assets in a built HTML5 advertising ZIP, save a verified ZIP and JSON report, and fail the build if the complete ZIP remains over your byte budget.
 
-[Available in GitHub Marketplace](https://github.com/marketplace/actions/creativepack-html5-zip-optimizer). The workflow below pins the independently reviewed implementation to an immutable source commit.
+[Available in GitHub Marketplace](https://github.com/marketplace/actions/creativepack-html5-zip-optimizer). The workflow below pins the signed source for [v0.2.0](https://github.com/israeldi/creativepack-optimize-action/releases/tag/v0.2.0).
 
 **Trying it on a real build?** [Share voluntary, non-sensitive preflight or hosted-run feedback](https://github.com/israeldi/creativepack-optimize-action/issues/1). Independent hosted-processing reliability and production adoption are not yet established; see that issue for a safe test/reporting checklist. Do not share customer creatives, API keys, or private reports.
 
@@ -42,7 +42,7 @@ The byte breakdown describes the input ZIP. Repacking can change compressed size
 ```yaml
 - name: Optimize the built creative ZIP
   id: creativepack
-  uses: israeldi/creativepack-optimize-action@9dddbae7e6a4406af28fdfa29a998d49790f4183
+  uses: israeldi/creativepack-optimize-action@2d7d2dbb67cbb4385384ee3c42b0d3635abe4f4b
   with:
     rapidapi-key: ${{ secrets.CREATIVEPACK_RAPIDAPI_KEY }}
     input: dist/banner.zip

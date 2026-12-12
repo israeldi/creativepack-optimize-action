@@ -32,7 +32,7 @@ The example `153600` is a 150 KiB whole-archive budget chosen for illustration. 
     set -euo pipefail
     tool_dir="$(mktemp -d "$RUNNER_TEMP/creativepack-preflight.XXXXXX")"
     git clone --quiet https://github.com/israeldi/creativepack-optimize-action.git "$tool_dir"
-    git -C "$tool_dir" checkout --quiet --detach 864792503a6531a41191f67e10384ab51263d8a8
+    git -C "$tool_dir" checkout --quiet --detach 2d7d2dbb67cbb4385384ee3c42b0d3635abe4f4b
     python3 "$tool_dir/preflight.py" dist/banner.zip --budget-bytes "$ZIP_BUDGET_BYTES" > "$tool_dir/preflight.json"
     python3 - "$tool_dir/preflight.json" <<'PY'
     import json, os, sys
@@ -53,7 +53,7 @@ The example `153600` is a 150 KiB whole-archive budget chosen for illustration. 
 - name: Optimize only a candidate ZIP
   id: creativepack
   if: steps.preflight.outputs.optimize == 'true'
-  uses: israeldi/creativepack-optimize-action@9dddbae7e6a4406af28fdfa29a998d49790f4183
+  uses: israeldi/creativepack-optimize-action@2d7d2dbb67cbb4385384ee3c42b0d3635abe4f4b
   with:
     rapidapi-key: ${{ secrets.CREATIVEPACK_RAPIDAPI_KEY }}
     input: dist/banner.zip
@@ -75,4 +75,4 @@ The first step retrieves the public source from GitHub; the preflight itself is 
 
 ## Verification boundary
 
-The recipe's Python routing block was tested locally with synthetic JSON reports for the four documented preflight statuses, an unknown status, malformed JSON and mismatched budget. Those tests cover routing only, not a live GitHub Actions job or a successful hosted request. The preflight and Action source pins are from the existing worked example and README. See the [recorded free preflight example](zip-preflight-example.md) and [voluntary testing issue](https://github.com/israeldi/creativepack-optimize-action/issues/1). Independent hosted-processing reliability and customer adoption remain unverified. AI assisted this guide.
+The recipe's Python routing block was tested locally with synthetic JSON reports for the four documented preflight statuses, an unknown status, malformed JSON and mismatched budget. Those tests cover routing only, not a live GitHub Actions job or a successful hosted request. The preflight and optional hosted step both use the signed source for [v0.2.0](https://github.com/israeldi/creativepack-optimize-action/releases/tag/v0.2.0). See the [recorded free preflight example](zip-preflight-example.md) and [voluntary testing issue](https://github.com/israeldi/creativepack-optimize-action/issues/1). Independent hosted-processing reliability and customer adoption remain unverified. AI assisted this guide.
