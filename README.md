@@ -87,7 +87,7 @@ Supported local bounds are 8 MiB input ZIP, 256 members, 32 MiB expanded content
 
 The selected ZIP and processing options pass from the GitHub runner through RapidAPI to CreativePack. Use archives you are authorized to transmit. The key is placed only in the RapidAPI request header. It is not placed in command arguments, printed in diagnostics or included in step outputs. Error response content is not logged; an unexpected reflected key in a successful response is rejected before saving.
 
-The Action writes the ZIP and report to your runner, and performs no artifact upload itself. The report can contain archive member names and processing metadata; choose artifact visibility and retention for your project. Read the service's current [privacy policy](https://creativepack.flamingoapis.synology.me:8443/privacy), [terms](https://creativepack.flamingoapis.synology.me:8443/terms) and [RapidAPI listing](https://rapidapi.com/IsraelDiego/api/creativepack) before connecting production creatives.
+The Action writes the ZIP and report to your runner, and performs no artifact upload itself. The report can contain archive member names and processing metadata; choose artifact visibility and retention for your project. Before connecting production creatives, read [Flamingo API processing and privacy guidance](https://flamingo-api-guides.flatemu1.chatgpt.site/privacy/), [RapidAPI platform terms](https://rapidapi.com/page/terms), and the [CreativePack listing](https://rapidapi.com/IsraelDiego/api/creativepack).
 
 ## Local verification
 
