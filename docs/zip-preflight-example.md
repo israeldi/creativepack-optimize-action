@@ -6,6 +6,8 @@ Before paying to shrink a creative ZIP, check which files occupy its current byt
 
 The silent video uses explanatory cards showing the recorded result. For the destinations mentioned in its final card, use [the free local check](../README.md#check-your-zip-locally-first) or [current CreativePack API plans](https://rapidapi.com/IsraelDiego/api/creativepack/pricing) directly.
 
+[Use the designer handoff example and template](https://israeldi.github.io/products/creativepack-zip-preflight/#creativepack-designer-handoff) to share the byte limit and ranked files.
+
 ## What the inspection measured
 
 One run on December 7, 2026 returned exit code `0`, with no stderr, using Python 3.12.16. The input archive remained unchanged. The requested **153,600-byte complete-ZIP budget is an illustrative 150 KiB target**, not a universal ad-network requirement.
