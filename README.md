@@ -28,7 +28,7 @@ Replace the ZIP path and byte limit with your delivery requirements. The budget 
 | --- | --- |
 | `already_within_budget` | Your current archive meets the target. |
 | `no_png_or_jpeg_candidates` | Review the other assets for reductions. |
-| `review_nonimage_bytes_and_zip_overhead` | Review the current nonimage payload and ZIP overhead before trying the service. |
+| `review_nonimage_bytes_and_zip_overhead` | Inspect nonimage files and ZIP overhead. [See a worked example where a clean rebuild meets the target](docs/zip-budget-review-notes.md). |
 | `candidate_for_optimization` | Review current plans and, if suitable, try one authorized ZIP using an available allowance. Read the result report before considering repeated builds. [CreativePack pricing](https://rapidapi.com/IsraelDiego/api/creativepack/pricing) |
 
 The byte breakdown describes the input ZIP. Repacking can change compressed sizes and ZIP overhead. PNG and JPEG signatures identify candidates for inspection. The hosted optimizer determines the savings on each actual creative.
