@@ -4,6 +4,8 @@ Optimize PNG/JPEG assets in a built HTML5 advertising ZIP, save a verified ZIP a
 
 [Available in GitHub Marketplace](https://github.com/marketplace/actions/creativepack-html5-zip-optimizer). The workflow below pins the signed source for [v0.2.0](https://github.com/israeldi/creativepack-optimize-action/releases/tag/v0.2.0).
 
+[Follow CreativePack releases](https://github.com/israeldi/creativepack-optimize-action/releases.atom) in an Atom reader to get updates when a new version is published.
+
 **Trying it on a real build?** [Share voluntary, non-sensitive preflight or hosted-run feedback](https://github.com/israeldi/creativepack-optimize-action/issues/1). Independent hosted-processing reliability and production adoption are not yet established; see that issue for a safe test/reporting checklist. Do not share customer creatives, API keys, or private reports.
 
 **Best fit:** teams that repeatedly build HTML5 ad ZIPs and want a byte-budget gate with a verified output ZIP and processing report. For a one-off ZIP, manual image optimization and a local size check may be simpler. [Use the conditional CI recipe](docs/ci-budget-gate.md) to check locally first, skip hosted requests for already-compliant ZIPs, and route only candidate archives to the optional subscribed optimizer. [Check current service plans](https://rapidapi.com/IsraelDiego/api/creativepack/pricing) before enabling processing.
