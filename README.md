@@ -35,6 +35,8 @@ Replace the ZIP path and byte limit with your delivery requirements. The budget 
 
 The byte breakdown describes the input ZIP. Repacking can change compressed sizes and ZIP overhead. PNG and JPEG signatures identify candidates for inspection. The hosted optimizer determines the savings on each actual creative.
 
+[Compare one ZIP against several placement limits](examples/placement-budgets/) using the published fictional sample and the existing free preflight. [Follow updates to the example in Atom](https://github.com/israeldi/creativepack-optimize-action/commits/main/examples/placement-budgets.atom).
+
 ## Connect a build
 
 1. Check current plan availability, price, request limits and billing terms; choose the plan that fits your build volume. If a free allowance is available, you can use it for an authorized first run. [CreativePack on RapidAPI](https://rapidapi.com/IsraelDiego/api/creativepack/pricing)
